@@ -1,21 +1,21 @@
 Welcome to the moduli.github.io wiki!
 
-% /Users/moduli/Dropbox/Code/octopress 
+% cd /Users/moduli/Dropbox/Code/Website 
 
-NEW POSTS
+**NEW POSTS**
 
 % rake new_post["title"]		// new blog post
 
 % rake new_page['Video.markdown']	// new main page
 
-COMPILE
+**EDIT POST**
+
+[website]/source/_posts/*.markdown
+
+**COMPILE**
 
 % rake generate
 
-% s3_website push
+**POST TO GITHUB**
 
-UPDATE S3_WEBSITE TOOL
-
-% gem install s3_website	// initial install
-
-% gem update s3_website		// get new version
+"rake generate" creates output in "_site" directory. Copy contents of _site directory to the moduli.github.io git repository to make updates.
